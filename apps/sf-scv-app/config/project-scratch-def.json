@@ -1,0 +1,23 @@
+{
+  "orgName": "my company",
+  "edition": "Partner Developer",
+  "features": [
+    "EnableSetPasswordInApi",
+    "ServiceCloud",
+    "ServiceCloudVoicePartnerTelephony:50"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+    "mobileSettings": {
+      "enableS1EncryptedStoragePref2": false
+    },
+    "omniChannelSettings": {
+      "enableOmniChannel": true
+    },
+    "serviceCloudVoiceSettings": {
+      "enableServiceCloudVoice": true
+    }
+  }
+}

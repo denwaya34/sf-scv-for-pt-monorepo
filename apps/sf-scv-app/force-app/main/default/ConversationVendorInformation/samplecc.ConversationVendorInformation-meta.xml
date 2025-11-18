@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ConversationVendorInfo xmlns="http://soap.sforce.com/2006/04/metadata">
+  <einsteinConversationInsightsSupported>true</einsteinConversationInsightsSupported>
+  <partnerContactCenterListSupported>false</partnerContactCenterListSupported>
+  <partnerTransferDestinationsSupported>false</partnerTransferDestinationsSupported>
+  <agentSSOSupported>false</agentSSOSupported>
+  <keyProvisioningSupported>true</keyProvisioningSupported>
+  <universalCallRecordingAccessSupported>false</universalCallRecordingAccessSupported>
+  <partnerPhoneNumbersSupported>false</partnerPhoneNumbersSupported>
+  <connectorUrl>https://localhost:5173/index.html</connectorUrl>
+  <developerName>samplecc</developerName>
+  <integrationClass>SampleIntegrationImpl</integrationClass>
+  <intelligenceSupported>false</intelligenceSupported>
+  <masterLabel>Sample Contact Center</masterLabel>
+  <namedCredentialSupported>false</namedCredentialSupported>
+  <queueManagementSupported>false</queueManagementSupported>
+  <unifiedRoutingSupported>false</unifiedRoutingSupported>
+  <userSyncingSupported>false</userSyncingSupported>
+  <vendorType>ServiceCloudVoicePartner</vendorType>
+</ConversationVendorInfo>

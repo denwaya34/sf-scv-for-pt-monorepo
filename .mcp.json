@@ -1,0 +1,61 @@
+{
+  "mcpServers": {
+    "sequential-thinking": {
+      "command": "bunx",
+      "args": [
+        "@modelcontextprotocol/server-sequential-thinking@latest"
+      ]
+    },
+    "ESLint": {
+      "type": "stdio",
+      "command": "bunx",
+      "args": [
+        "@eslint/mcp@latest"
+      ]
+    },
+    "serena": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/oraios/serena",
+        "serena",
+        "start-mcp-server",
+        "--context",
+        "ide-assistant",
+        "--project",
+        ".",
+        "--enable-web-dashboard",
+        "false"
+      ],
+      "env": {}
+    },
+    "context7": {
+      "type": "stdio",
+      "command": "bunx",
+      "args": [
+        "@upstash/context7-mcp@latest"
+      ],
+      "env": {}
+    },
+    "Salesforce DX": {
+      "command": "bunx",
+      "args": [
+        "@salesforce/mcp@latest",
+        "--orgs",
+        "DEFAULT_TARGET_ORG",
+        "--toolsets",
+        "orgs,metadata,data,users,testing"
+      ]
+    },
+    "codex": {
+      "type": "stdio",
+      "command": "bunx",
+      "args": [
+        "@openai/codex@latest",
+        "mcp-server"
+      ],
+      "env": {}
+    }
+  }
+}

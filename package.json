@@ -1,0 +1,28 @@
+{
+  "name": "sf-scv-for-pt-monorepo",
+  "private": true,
+  "scripts": {
+    "sf-scv-app:sf:open": "pnpm --filter sf-scv-app run sf:open",
+    "sf-scv-app:sf:deploy": "pnpm --filter sf-scv-app run sf:deploy",
+    "vite-sf-scv-app:dev": "pnpm --filter vite-sf-scv-app run dev"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "prettier": "^3.6.2",
+    "turbo": "^2.6.1",
+    "typescript": "5.9.2"
+  },
+  "packageManager": "pnpm@10.22.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:rolldown-vite@7.2.5"
+    },
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "unrs-resolver"
+    ]
+  }
+}

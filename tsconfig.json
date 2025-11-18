@@ -1,0 +1,11 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/sf-scv-app/tsconfig.json"
+    },
+    {
+      "path": "./apps/vite-sf-scv-app/tsconfig.json"
+    }
+  ]
+}
